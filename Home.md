@@ -7,4 +7,4 @@ I had three goals in mind when I started with this project:
 
 - To learn Nuxt3 with Supabase. Vue3 is one of my favorite front-end frameworks, and when Nuxt3 was officially released in 2022, I was thrilled to learn and utilize this technology in a project. Additionally, I have been tinkering with Supabase for over a year now, making it a natural fit to combine both technologies for this project.
 
-- To deploy a _"production-ready"_ open-source project. While I have previously worked on personal open-source projects, only Space Distortion was released as production-ready. Since 2022, I have been eager to start another project, and **PseudoRESTAPI** presented the perfect opportunity for me to do so.
+- To deploy a _"production-ready"_ open-source project. While I have previously worked on personal open-source projects, only [Space Distortion](https://netervati.itch.io/space-distortion) was released as production-ready. Since 2022, I have been eager to start another project, and **PseudoRESTAPI** presented the perfect opportunity for me to do so.
