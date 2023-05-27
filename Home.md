@@ -14,4 +14,4 @@ I had three goals in mind when I started with this project:
 
 **PseudoRESTAPI** has two main applications: the web and the gateway.
 
-The web application serves as the interface where users can create resources that are accessible through the gateway application. The gateway exposes these resources through a RESTful endpoint, which the user also creates within the web application. Unlike the web application, the gateway handles authentication via the [basic scheme](https://datatracker.ietf.org/doc/html/rfc7617). Further details on this topic will be discussed later in the wiki.
+The web application serves as the interface where users can create resources that are accessible through the gateway application. The gateway exposes these resources through a RESTful endpoint, which the user also creates within the web application. Unlike the web application, the gateway handles authentication via the [basic scheme](https://datatracker.ietf.org/doc/html/rfc7617). Further details on this topic will be discussed in later sections.
