@@ -1,1 +1,1 @@
-You can view the project documentation [here](https://github.com/netervati/pseudo-rest-api/blob/main/docs/introduction.md).
+You can view the project documentation [here](https://github.com/netervati/pseudo-rest-api/blob/main/docs/README.md).
